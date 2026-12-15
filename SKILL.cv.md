@@ -25,7 +25,7 @@ Core Principles
 
 Workflow
 
-Step 0: Check How the Application Will Be Assessed (do this first)
+Step 1: Check How the Application Will Be Assessed (do this first)
 Before polishing any CV, find out from the call, website, open-day slides or FAQs:
 1. Is the CV read at all? Some programmes screen blind and state that supervisors and boards do not read CVs. If so, the CV is only a source document: build the Evidence Bank (Step 2b) and send the user to the academic-coverletter-builder skill (Mode B) so that every proof point reaches the answer boxes.
 2. Blind-review rules: are names, institutions or supervisors to be omitted? Is there a generative AI policy? Are DOIs and citations checked?
@@ -33,7 +33,7 @@ Before polishing any CV, find out from the call, website, open-day slides or FAQ
 4. Base rates if published or stated (applicants versus interviews). Give the user a realistic expectation and recommend applying to several routes in parallel. Do not give optimistic percentages without data.
 Record the answers in a short "Assessment Profile" and use it to decide what to build.
 
-Step 1: Identify Target Role Criteria
+Step 2: Identify Target Role Criteria
 If the user provides a PhD project description, person specification, or supervisor profile:
 
 1. Extract the explicit and implicit requirements (domain knowledge, technical/lab/computational methods, research independence, teamwork, communication).
@@ -42,14 +42,14 @@ If the user provides a PhD project description, person specification, or supervi
 
 If no specific role is provided yet, guide the user to build a comprehensive Master CV and general skill bank first.
 
-Step 1b: Eligibility Block (required for every application)
+Step 3: Eligibility Block (required for every application)
 For each degree record: institution, award, dates, overall classification or mark, grading scale, UK or target-country equivalence, and status (awarded, expected, date).
 - Missing classification or score is a BLOCKER, not a placeholder. A panel that cannot see it cannot assess it.
 - Do not convert grades yourself. Use the programme's or an official equivalence source and cite it; if none is found, say so and tell the user to ask the programme.
 - Check the minimum entry requirement (for example upper second class or equivalent) and state plainly whether the user clearly meets it, probably meets it, or is uncertain.
 - Check fee status and funding eligibility, English-language requirement, visa needs, and any scholarship obligations (return-service or bond terms).
 
-Step 2: Map Experiences Across Core Skill Categories
+Step 4: Map Experiences Across Core Skill Categories
 Organize and extract the user's background into six core academic skill categories:
 
 1. Research and Technical Execution: Experimental design, fieldwork, qualitative/quantitative methods, troubleshooting, lab techniques, statistical analysis, and programming/software tools (e.g., R, Python, MATLAB, SPSS, NVivo, domain-specific software).
@@ -59,7 +59,7 @@ Organize and extract the user's background into six core academic skill categori
 5. Project Management and Leadership: Independent project execution, meeting milestones/deadlines, organising conferences/seminars, committee or editorial/peer-review service, and budget/resource management.
 6. Languages and Digital/IT Skills: Working proficiency in relevant languages (noting academic or field usage) and computing, data management, or reference management tools.
 
-Step 2b: Build the Evidence Bank (Methods and Skills Ledger)
+Step 5: Build the Evidence Bank (Methods and Skills Ledger)
 For every method, instrument, model or engagement activity the user has used, record as notes (not a layout table):
 - Name: the specific method, instrument, standard or software (for example the exact analytical method, test kit, statistical test, modelling tool, field protocol).
 - What the user did with it, at what scale (samples, sites, years, participants).
@@ -70,7 +70,7 @@ Cover all five evidence types panels look for: analytical methods, modelling or 
 
 Gap register: for each target criterion list the evidence, its strength (strong, moderate, gap), and a one-line honest plan to close any gap. Use it to decide which gaps to name in an application.
 
-Step 3: Structure Essential Academic CV Sections
+Step 6: Structure Essential Academic CV Sections
 Assemble the CV using clear, meaningful headings (avoid vague headings like "Other"):
 
 1. Contact Details: Keep concise (name, email, phone, location/institution, relevant academic profile or portfolio URL such as ORCID). For UK-style applications omit date of birth, gender, place of birth and home street address unless the call requires them.
@@ -84,7 +84,7 @@ Assemble the CV using clear, meaningful headings (avoid vague headings like "Oth
 9. Technical Skills and Languages: Group logically so selectors can verify required competencies at a glance.
 10. Referees: Include 2-3 academic referees (typically including current/recent research supervisors) with titles, affiliations, and contact details.
 
-Step 4: Rewrite Bullets for Evidence and Impact
+Step 7: Rewrite Bullets for Evidence and Impact
 Transform passive descriptions into impact-focused bullets using this pattern:
 
 [Past-tense action verb] + [specific method, tool, or scope] + [quantified outcome, deliverable, or impact]
@@ -94,7 +94,7 @@ Transform passive descriptions into impact-focused bullets using this pattern:
 
 For short skills boxes (about 250 to 500 characters), use: [two or three specific methods] + [what was done and at what scale] + [output] + [one transferable skill with a concrete example]. Never submit a bare list.
 
-Step 5: Consistency and Accuracy Audit (before finalising)
+Step 8: Consistency and Accuracy Audit (before finalising)
 Compare every version of the CV and the thesis or source documents, and report conflicts:
 - Dates, job titles and overlaps between versions (for example two roles with overlapping dates).
 - Verbs against the source (led, coordinated, supported, contributed).
